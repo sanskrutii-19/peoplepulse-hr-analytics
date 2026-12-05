@@ -1,0 +1,6 @@
+department,headcount,leavers,attrition_rate
+Finance,111,11,0.0990990990990991
+Human Resources,81,10,0.12345679012345678
+Operations,199,24,0.12060301507537688
+Research & Development,335,68,0.20298507462686566
+Sales,224,23,0.10267857142857142

@@ -1,0 +1,5 @@
+Headcount = DISTINCTCOUNT(employees_clean[employee_id])
+Leavers = CALCULATE([Headcount], employees_clean[attrition] = "Yes")
+Attrition Rate = DIVIDE([Leavers], [Headcount], 0)
+Average Tenure = AVERAGE(employees_clean[years_at_company])
+Average Monthly Income = AVERAGE(employees_clean[monthly_income])

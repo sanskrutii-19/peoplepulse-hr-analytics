@@ -1,0 +1,951 @@
+employee_id,age,department,job_role,monthly_income,years_at_company,job_satisfaction,overtime,work_life_balance,training_last_year,attrition
+EMP-0001,33,Operations,Analyst,68710,14,2,Yes,1,0,No
+EMP-0002,50,Finance,Associate,71938,18,1,Yes,1,3,No
+EMP-0003,59,Human Resources,Analyst,80271,0,2,No,4,6,Yes
+EMP-0004,57,Research & Development,Specialist,75455,10,1,No,4,5,No
+EMP-0005,26,Sales,Associate,74898,15,1,No,1,1,No
+EMP-0006,57,Finance,Manager,50766,16,3,No,2,0,No
+EMP-0007,52,Research & Development,Executive,70296,19,4,No,2,5,No
+EMP-0008,27,Human Resources,Analyst,37900,15,1,No,4,5,No
+EMP-0009,21,Operations,Technician,93118,19,1,No,2,6,No
+EMP-0010,29,Research & Development,Specialist,39754,20,1,No,2,4,No
+EMP-0011,58,Operations,Associate,58764,19,3,No,3,3,No
+EMP-0012,51,Research & Development,Technician,41260,9,4,No,2,5,No
+EMP-0013,44,Sales,Specialist,51857,8,2,No,1,4,No
+EMP-0014,46,Sales,Specialist,65242,8,1,No,2,5,No
+EMP-0015,37,Human Resources,Associate,55482,19,1,Yes,1,1,No
+EMP-0016,57,Research & Development,Analyst,85596,5,3,No,3,6,No
+EMP-0017,27,Finance,Analyst,69084,15,2,No,4,0,No
+EMP-0018,33,Finance,Manager,56668,13,2,Yes,4,0,Yes
+EMP-0019,29,Research & Development,Specialist,62596,1,1,Yes,2,4,Yes
+EMP-0020,54,Research & Development,Technician,86955,10,4,Yes,2,4,No
+EMP-0021,42,Human Resources,Technician,81360,4,2,No,1,3,Yes
+EMP-0022,48,Research & Development,Manager,44502,15,3,Yes,2,6,Yes
+EMP-0023,57,Operations,Manager,52748,9,3,No,1,6,No
+EMP-0024,28,Sales,Associate,73546,7,1,No,3,5,No
+EMP-0025,59,Operations,Analyst,71361,1,1,No,4,1,No
+EMP-0026,26,Sales,Associate,46093,2,4,No,1,0,No
+EMP-0027,51,Sales,Analyst,78484,16,4,Yes,3,0,No
+EMP-0028,49,Finance,Specialist,48964,18,2,No,3,4,No
+EMP-0029,54,Sales,Manager,88469,6,1,Yes,2,4,No
+EMP-0030,27,Research & Development,Specialist,74530,17,2,No,3,5,No
+EMP-0031,59,Sales,Analyst,44625,11,4,No,3,0,No
+EMP-0032,52,Finance,Technician,55477,7,3,No,2,1,No
+EMP-0033,25,Research & Development,Specialist,55164,9,1,No,4,2,No
+EMP-0034,43,Sales,Technician,67878,14,3,No,3,4,No
+EMP-0035,53,Research & Development,Manager,61328,19,1,No,2,0,No
+EMP-0036,40,Sales,Executive,44381,10,2,No,3,5,No
+EMP-0037,36,Operations,Manager,39903,7,2,No,3,0,No
+EMP-0038,32,Sales,Manager,74882,15,2,Yes,1,3,No
+EMP-0039,41,Research & Development,Associate,70152,11,3,Yes,1,6,Yes
+EMP-0040,60,Research & Development,Analyst,66900,8,1,No,2,1,Yes
+EMP-0041,45,Research & Development,Manager,69873,9,4,No,1,4,No
+EMP-0042,49,Operations,Analyst,53859,11,3,No,2,3,No
+EMP-0043,52,Research & Development,Analyst,68312,2,2,Yes,2,5,No
+EMP-0044,52,Finance,Analyst,110693,1,4,Yes,4,4,No
+EMP-0045,37,Research & Development,Manager,86142,13,2,No,1,5,No
+EMP-0046,51,Human Resources,Technician,59809,3,2,Yes,3,2,Yes
+EMP-0047,34,Research & Development,Executive,55579,11,1,No,3,1,No
+EMP-0048,44,Sales,Analyst,26000,16,4,Yes,2,4,Yes
+EMP-0049,33,Sales,Manager,84236,4,4,Yes,4,6,Yes
+EMP-0050,58,Sales,Executive,79159,8,1,Yes,2,3,No
+EMP-0051,50,Operations,Manager,55211,20,4,No,2,5,No
+EMP-0052,44,Finance,Executive,39229,0,4,No,1,6,No
+EMP-0053,39,Research & Development,Manager,44205,15,2,No,2,4,No
+EMP-0054,41,Research & Development,Associate,72999,3,4,No,1,5,No
+EMP-0055,52,Finance,Technician,63392,19,3,No,4,3,No
+EMP-0056,31,Research & Development,Manager,77449,8,3,No,1,5,No
+EMP-0057,54,Research & Development,Associate,66556,0,1,No,4,2,No
+EMP-0058,32,Finance,Analyst,82402,15,1,No,1,3,No
+EMP-0059,26,Sales,Specialist,71652,3,3,No,2,0,No
+EMP-0060,50,Research & Development,Executive,79918,7,2,No,1,1,No
+EMP-0061,49,Sales,Associate,27386,10,4,No,2,4,No
+EMP-0062,34,Sales,Executive,42782,15,1,No,3,5,No
+EMP-0063,46,Finance,Executive,58442,8,4,No,2,0,No
+EMP-0064,50,Finance,Specialist,84432,18,3,No,3,0,No
+EMP-0065,52,Operations,Manager,98850,10,4,Yes,4,0,No
+EMP-0066,59,Sales,Specialist,62044,7,4,No,1,3,No
+EMP-0067,55,Finance,Manager,53992,7,4,Yes,2,2,Yes
+EMP-0068,38,Operations,Technician,29811,16,2,Yes,3,0,Yes
+EMP-0069,30,Human Resources,Analyst,80544,13,3,No,3,5,No
+EMP-0070,24,Operations,Executive,55097,2,1,No,1,3,Yes
+EMP-0071,43,Operations,Specialist,118250,15,2,No,1,0,No
+EMP-0072,47,Operations,Analyst,51691,8,2,No,2,4,No
+EMP-0073,48,Operations,Executive,102895,7,2,No,3,6,No
+EMP-0074,21,Human Resources,Executive,78471,2,3,No,4,2,No
+EMP-0075,49,Research & Development,Specialist,46491,20,1,No,2,6,Yes
+EMP-0076,52,Operations,Technician,69179,1,3,No,3,2,No
+EMP-0077,49,Operations,Analyst,78885,20,2,Yes,2,0,No
+EMP-0078,42,Sales,Associate,60945,1,1,No,1,0,No
+EMP-0079,21,Research & Development,Specialist,80084,10,3,No,2,0,No
+EMP-0080,40,Research & Development,Associate,79687,2,4,No,2,2,No
+EMP-0081,46,Operations,Executive,75734,10,3,Yes,1,2,No
+EMP-0082,43,Sales,Technician,64703,17,1,No,3,3,No
+EMP-0083,43,Research & Development,Technician,43851,12,3,No,2,3,No
+EMP-0084,41,Research & Development,Technician,63618,11,3,No,1,6,No
+EMP-0085,43,Sales,Analyst,68169,2,3,No,2,0,No
+EMP-0086,33,Operations,Analyst,31231,19,2,Yes,4,6,No
+EMP-0087,45,Research & Development,Associate,68046,7,1,No,3,1,No
+EMP-0088,32,Sales,Specialist,63258,11,1,No,2,6,No
+EMP-0089,40,Research & Development,Associate,41661,18,2,No,4,0,No
+EMP-0090,37,Finance,Executive,59006,13,3,Yes,1,0,No
+EMP-0091,49,Human Resources,Specialist,59387,15,3,No,2,0,No
+EMP-0092,56,Research & Development,Executive,99742,3,3,No,3,2,Yes
+EMP-0093,46,Research & Development,Technician,68962,9,2,No,2,6,No
+EMP-0094,26,Operations,Executive,83649,11,2,No,3,3,No
+EMP-0095,47,Finance,Executive,62879,3,1,No,3,1,No
+EMP-0096,33,Finance,Technician,31270,8,4,Yes,2,4,No
+EMP-0097,22,Research & Development,Manager,77102,17,2,No,4,3,No
+EMP-0098,28,Operations,Associate,53153,19,3,No,4,4,No
+EMP-0099,60,Finance,Manager,58959,17,2,No,2,5,Yes
+EMP-0100,38,Research & Development,Specialist,46047,19,2,No,4,5,No
+EMP-0101,29,Operations,Technician,66310,20,1,Yes,3,1,No
+EMP-0102,26,Operations,Analyst,84173,4,4,Yes,1,3,No
+EMP-0103,47,Finance,Analyst,81789,17,1,No,1,4,No
+EMP-0104,51,Finance,Manager,93551,13,4,No,1,3,No
+EMP-0105,35,Research & Development,Specialist,96103,18,1,Yes,1,6,No
+EMP-0106,25,Research & Development,Manager,28174,13,1,No,2,6,No
+EMP-0107,35,Sales,Executive,43515,2,4,No,1,5,No
+EMP-0108,47,Research & Development,Specialist,32453,11,4,No,3,1,Yes
+EMP-0109,25,Research & Development,Manager,76375,15,4,No,2,3,No
+EMP-0110,31,Research & Development,Technician,52525,2,4,No,3,5,No
+EMP-0111,21,Operations,Executive,56195,10,2,No,3,1,No
+EMP-0112,39,Sales,Specialist,61101,13,1,No,2,4,No
+EMP-0113,27,Operations,Analyst,71886,9,3,No,3,1,No
+EMP-0114,28,Research & Development,Specialist,38264,16,3,No,4,0,No
+EMP-0115,25,Sales,Specialist,42340,2,3,Yes,2,1,No
+EMP-0116,50,Sales,Associate,65023,7,1,No,2,6,No
+EMP-0117,40,Research & Development,Analyst,86577,19,1,No,3,6,No
+EMP-0118,58,Research & Development,Technician,64543,10,3,No,4,5,No
+EMP-0119,36,Research & Development,Analyst,50750,3,4,No,3,1,No
+EMP-0120,29,Human Resources,Executive,26332,2,4,No,4,5,No
+EMP-0121,29,Research & Development,Analyst,82148,12,3,No,1,1,No
+EMP-0122,59,Sales,Executive,51753,19,2,Yes,1,0,Yes
+EMP-0123,44,Research & Development,Specialist,44346,1,2,No,2,1,No
+EMP-0124,34,Sales,Manager,34124,2,3,No,1,0,No
+EMP-0125,47,Sales,Associate,39096,7,3,Yes,1,4,Yes
+EMP-0126,43,Sales,Executive,47698,4,1,Yes,1,4,Yes
+EMP-0127,25,Finance,Analyst,60701,2,2,No,2,0,No
+EMP-0128,49,Finance,Manager,43243,6,3,No,4,0,No
+EMP-0129,25,Operations,Analyst,68343,13,4,No,4,3,No
+EMP-0130,28,Finance,Executive,60564,17,4,Yes,2,0,No
+EMP-0131,49,Research & Development,Analyst,104996,6,4,No,4,5,No
+EMP-0132,38,Research & Development,Associate,34320,14,1,No,4,2,Yes
+EMP-0133,29,Sales,Analyst,67907,17,2,No,2,2,No
+EMP-0134,23,Human Resources,Technician,68132,0,3,No,2,0,No
+EMP-0135,44,Research & Development,Specialist,46450,17,4,Yes,4,4,No
+EMP-0136,48,Research & Development,Technician,66715,3,2,No,2,5,No
+EMP-0137,29,Operations,Specialist,78853,14,4,Yes,2,5,No
+EMP-0138,37,Sales,Executive,66737,15,3,No,4,3,No
+EMP-0139,34,Sales,Associate,89920,17,3,Yes,3,1,No
+EMP-0140,56,Operations,Technician,26000,8,3,Yes,2,0,No
+EMP-0141,52,Research & Development,Technician,49840,13,4,No,4,2,Yes
+EMP-0142,31,Research & Development,Executive,91551,0,3,Yes,3,3,No
+EMP-0143,41,Sales,Associate,81416,9,3,No,2,0,No
+EMP-0144,57,Research & Development,Executive,74729,20,2,No,2,0,No
+EMP-0145,34,Operations,Executive,87198,3,2,No,1,1,No
+EMP-0146,26,Finance,Technician,30502,3,3,Yes,1,0,No
+EMP-0147,32,Research & Development,Analyst,79321,14,4,No,4,0,No
+EMP-0148,45,Research & Development,Manager,84159,10,3,No,1,3,No
+EMP-0149,60,Research & Development,Specialist,53143,9,4,Yes,4,5,No
+EMP-0150,33,Human Resources,Specialist,112326,5,3,No,1,3,No
+EMP-0151,23,Research & Development,Associate,68534,3,2,No,3,0,No
+EMP-0152,28,Sales,Executive,26000,15,3,No,3,2,No
+EMP-0153,37,Finance,Executive,71863,7,3,No,4,0,No
+EMP-0154,24,Operations,Executive,52043,16,4,No,2,4,No
+EMP-0155,22,Operations,Analyst,85970,9,2,No,4,1,No
+EMP-0156,47,Operations,Analyst,74863,8,1,No,2,2,Yes
+EMP-0157,53,Research & Development,Analyst,54237,4,1,Yes,4,6,No
+EMP-0158,30,Finance,Technician,92044,13,1,No,1,4,No
+EMP-0159,41,Operations,Executive,81910,5,3,No,2,5,No
+EMP-0160,43,Sales,Associate,50097,19,4,No,3,2,No
+EMP-0161,47,Research & Development,Specialist,62263,8,3,No,3,6,No
+EMP-0162,60,Sales,Executive,74305,17,1,Yes,4,5,No
+EMP-0163,56,Operations,Executive,58443,9,2,No,2,3,No
+EMP-0164,33,Operations,Analyst,58981,8,4,Yes,3,4,No
+EMP-0165,60,Operations,Executive,65661,9,1,No,3,4,No
+EMP-0166,22,Research & Development,Manager,45816,9,3,No,4,1,Yes
+EMP-0167,59,Operations,Manager,26000,10,2,Yes,1,1,No
+EMP-0168,26,Sales,Executive,69304,18,4,No,1,4,No
+EMP-0169,25,Sales,Manager,29200,14,3,No,3,3,No
+EMP-0170,25,Human Resources,Specialist,47125,0,3,No,1,5,No
+EMP-0171,25,Finance,Technician,33112,1,3,No,1,3,No
+EMP-0172,39,Operations,Manager,35328,0,4,No,3,0,No
+EMP-0173,46,Research & Development,Associate,72674,14,3,No,2,4,No
+EMP-0174,50,Research & Development,Analyst,60998,4,3,Yes,2,4,Yes
+EMP-0175,21,Research & Development,Analyst,60349,8,4,Yes,2,2,No
+EMP-0176,32,Sales,Analyst,41314,17,3,Yes,3,5,No
+EMP-0177,26,Operations,Manager,53195,2,3,No,2,2,No
+EMP-0178,26,Research & Development,Associate,71776,3,2,No,4,0,No
+EMP-0179,50,Sales,Associate,64062,1,2,No,1,0,Yes
+EMP-0180,46,Research & Development,Specialist,79808,5,1,No,1,6,Yes
+EMP-0181,29,Finance,Associate,82372,1,3,Yes,1,2,No
+EMP-0182,33,Operations,Specialist,60460,13,2,No,4,2,No
+EMP-0183,57,Sales,Analyst,31660,15,4,No,2,2,No
+EMP-0184,44,Sales,Executive,51380,3,4,Yes,1,5,No
+EMP-0185,30,Operations,Analyst,63242,11,4,No,2,4,No
+EMP-0186,58,Research & Development,Manager,51023,6,2,Yes,3,6,No
+EMP-0187,28,Research & Development,Analyst,46017,1,3,No,2,6,Yes
+EMP-0188,32,Sales,Associate,66256,9,4,No,2,6,No
+EMP-0189,48,Operations,Specialist,108745,14,3,Yes,1,2,No
+EMP-0190,41,Finance,Technician,56213,4,3,No,3,4,No
+EMP-0191,23,Sales,Manager,64949,16,2,No,1,2,No
+EMP-0192,53,Sales,Technician,41383,20,2,Yes,1,4,No
+EMP-0193,30,Sales,Specialist,87381,1,3,No,3,5,No
+EMP-0194,48,Research & Development,Specialist,80745,3,4,No,4,1,No
+EMP-0195,34,Sales,Technician,79503,6,1,Yes,3,6,Yes
+EMP-0196,51,Sales,Analyst,89476,17,1,No,4,2,No
+EMP-0197,56,Sales,Associate,57308,2,1,No,2,6,No
+EMP-0198,51,Research & Development,Executive,59556,9,3,Yes,3,5,Yes
+EMP-0199,57,Research & Development,Manager,95778,11,2,No,2,0,Yes
+EMP-0200,42,Research & Development,Technician,76389,2,2,No,3,2,No
+EMP-0201,23,Operations,Analyst,26000,0,4,No,4,2,No
+EMP-0202,42,Research & Development,Associate,73187,2,1,Yes,3,5,Yes
+EMP-0203,39,Operations,Associate,54529,1,1,Yes,1,5,No
+EMP-0204,49,Operations,Specialist,81167,10,1,No,3,0,No
+EMP-0205,30,Operations,Technician,72347,19,2,No,2,5,No
+EMP-0206,48,Sales,Technician,33670,7,3,Yes,3,1,No
+EMP-0207,38,Research & Development,Specialist,69839,5,1,No,3,2,No
+EMP-0208,47,Human Resources,Specialist,68791,4,1,No,3,1,No
+EMP-0209,37,Sales,Executive,71542,20,1,No,4,1,No
+EMP-0210,36,Sales,Manager,75360,20,4,No,4,3,No
+EMP-0211,29,Sales,Associate,91927,13,1,No,4,0,No
+EMP-0212,54,Human Resources,Manager,72450,9,3,No,3,0,No
+EMP-0213,23,Operations,Associate,65412,3,3,No,2,5,No
+EMP-0214,30,Research & Development,Technician,85663,19,1,No,1,2,Yes
+EMP-0215,38,Operations,Executive,105369,0,3,No,4,4,No
+EMP-0216,27,Finance,Executive,81471,3,2,No,4,6,No
+EMP-0217,57,Sales,Executive,68712,14,3,No,1,0,No
+EMP-0218,34,Research & Development,Technician,72786,3,1,No,1,5,No
+EMP-0219,30,Sales,Technician,69609,2,3,No,3,0,Yes
+EMP-0220,31,Operations,Executive,65333,12,4,No,1,5,No
+EMP-0221,28,Finance,Technician,103973,0,1,Yes,1,2,Yes
+EMP-0222,47,Finance,Specialist,51517,5,3,Yes,4,0,No
+EMP-0223,40,Finance,Technician,85788,13,3,No,1,1,No
+EMP-0224,30,Research & Development,Technician,62735,3,1,No,1,2,No
+EMP-0225,55,Operations,Associate,38352,15,3,No,4,5,No
+EMP-0226,47,Operations,Manager,61610,1,3,No,1,4,Yes
+EMP-0227,37,Finance,Associate,55158,12,2,Yes,4,5,No
+EMP-0228,41,Research & Development,Associate,75396,1,2,No,3,0,Yes
+EMP-0229,47,Sales,Executive,66643,15,3,Yes,3,6,No
+EMP-0230,27,Sales,Analyst,46604,15,3,No,4,3,No
+EMP-0231,53,Sales,Associate,91478,16,4,No,1,0,No
+EMP-0232,31,Research & Development,Specialist,84622,5,1,No,1,6,No
+EMP-0233,22,Finance,Analyst,93549,4,4,No,1,5,No
+EMP-0234,41,Operations,Manager,69265,20,1,Yes,2,0,No
+EMP-0235,56,Sales,Specialist,64357,15,3,Yes,4,3,No
+EMP-0236,50,Research & Development,Associate,77664,3,2,No,1,6,Yes
+EMP-0237,33,Sales,Executive,54605,0,1,Yes,2,4,No
+EMP-0238,36,Operations,Technician,67341,7,3,No,2,1,No
+EMP-0239,44,Finance,Technician,61838,13,3,Yes,1,4,No
+EMP-0240,30,Research & Development,Technician,38701,7,3,No,2,1,No
+EMP-0241,53,Research & Development,Manager,67294,16,2,Yes,1,2,Yes
+EMP-0242,32,Research & Development,Technician,57063,10,2,No,1,1,No
+EMP-0243,29,Research & Development,Executive,60634,20,3,No,3,4,No
+EMP-0244,24,Sales,Manager,71548,18,1,No,4,6,No
+EMP-0245,48,Research & Development,Specialist,87906,9,4,No,2,0,No
+EMP-0246,22,Research & Development,Technician,49722,17,3,Yes,3,4,Yes
+EMP-0247,53,Research & Development,Executive,58942,9,4,No,3,1,No
+EMP-0248,59,Research & Development,Technician,51229,0,1,Yes,4,5,No
+EMP-0249,25,Finance,Manager,50057,6,3,No,4,0,No
+EMP-0250,24,Research & Development,Analyst,54298,8,3,Yes,4,2,Yes
+EMP-0251,58,Research & Development,Manager,61464,20,4,No,4,1,No
+EMP-0252,25,Operations,Technician,75546,17,2,No,4,6,No
+EMP-0253,37,Research & Development,Executive,70768,3,4,No,4,0,No
+EMP-0254,55,Human Resources,Manager,45977,0,1,No,3,4,Yes
+EMP-0255,26,Sales,Technician,88295,11,4,Yes,2,0,No
+EMP-0256,47,Finance,Technician,81999,11,3,No,2,4,No
+EMP-0257,36,Research & Development,Executive,48779,15,4,No,3,5,No
+EMP-0258,38,Sales,Specialist,87034,5,1,No,4,5,No
+EMP-0259,58,Sales,Manager,70885,17,2,No,4,0,No
+EMP-0260,46,Finance,Manager,62184,8,3,No,3,5,No
+EMP-0261,33,Human Resources,Specialist,71445,7,3,No,1,2,No
+EMP-0262,58,Human Resources,Associate,64536,8,1,No,2,4,No
+EMP-0263,44,Research & Development,Associate,74811,19,3,No,3,6,No
+EMP-0264,24,Human Resources,Analyst,68372,8,2,No,2,0,No
+EMP-0265,36,Research & Development,Technician,58926,11,1,No,2,2,No
+EMP-0266,30,Sales,Associate,28535,18,3,No,2,6,No
+EMP-0267,46,Research & Development,Specialist,74489,0,3,No,1,0,No
+EMP-0268,55,Research & Development,Specialist,58274,11,1,Yes,2,1,No
+EMP-0269,22,Operations,Specialist,79003,14,4,No,2,3,No
+EMP-0270,52,Research & Development,Technician,73670,18,3,No,4,6,No
+EMP-0271,57,Research & Development,Technician,58742,1,2,Yes,1,2,No
+EMP-0272,60,Operations,Analyst,83414,15,4,No,2,2,No
+EMP-0273,47,Operations,Technician,68687,16,4,No,4,5,No
+EMP-0274,33,Research & Development,Associate,67946,7,4,Yes,2,0,Yes
+EMP-0275,26,Operations,Manager,62514,15,4,No,2,2,No
+EMP-0276,58,Sales,Specialist,95304,10,1,No,1,2,No
+EMP-0277,37,Operations,Analyst,52161,13,1,No,3,2,No
+EMP-0278,34,Sales,Associate,59192,8,1,Yes,4,4,Yes
+EMP-0279,50,Research & Development,Technician,42728,3,4,No,2,1,No
+EMP-0280,49,Operations,Analyst,78081,17,2,Yes,2,2,No
+EMP-0281,53,Sales,Associate,54521,4,2,No,3,6,No
+EMP-0282,56,Operations,Analyst,56539,3,4,Yes,2,5,No
+EMP-0283,56,Research & Development,Associate,55695,18,1,No,2,6,Yes
+EMP-0284,27,Sales,Manager,66129,19,2,Yes,4,4,No
+EMP-0285,27,Operations,Technician,42486,12,2,Yes,2,4,No
+EMP-0286,29,Research & Development,Manager,26000,12,2,No,4,1,No
+EMP-0287,46,Operations,Associate,73239,7,3,No,2,1,No
+EMP-0288,44,Operations,Technician,26956,12,3,No,3,3,No
+EMP-0289,55,Sales,Executive,80374,12,2,No,2,2,No
+EMP-0290,54,Research & Development,Associate,93053,10,1,No,3,5,No
+EMP-0291,53,Research & Development,Manager,62044,13,3,Yes,2,0,Yes
+EMP-0292,24,Research & Development,Analyst,88391,11,3,No,1,6,No
+EMP-0293,48,Sales,Executive,64563,18,3,No,3,1,No
+EMP-0294,55,Research & Development,Specialist,93786,14,2,No,4,2,No
+EMP-0295,60,Operations,Manager,56788,8,4,No,1,2,No
+EMP-0296,34,Sales,Technician,26000,13,3,No,3,6,No
+EMP-0297,52,Finance,Specialist,63562,4,4,No,3,5,No
+EMP-0298,37,Research & Development,Executive,95743,4,3,Yes,3,0,No
+EMP-0299,27,Sales,Specialist,74629,17,2,No,1,5,No
+EMP-0300,34,Sales,Technician,55724,12,2,No,1,4,No
+EMP-0301,31,Sales,Manager,70920,1,3,No,3,0,No
+EMP-0302,57,Human Resources,Specialist,82480,7,3,No,3,5,No
+EMP-0303,28,Sales,Manager,63459,20,3,No,2,0,No
+EMP-0304,26,Operations,Technician,112275,13,3,Yes,2,2,Yes
+EMP-0305,44,Operations,Associate,55686,18,2,No,3,1,No
+EMP-0306,43,Sales,Executive,83045,11,1,No,2,0,No
+EMP-0307,43,Operations,Associate,78715,0,2,No,2,3,No
+EMP-0308,26,Operations,Analyst,52403,3,4,No,3,4,No
+EMP-0309,40,Sales,Manager,57360,1,3,No,4,3,Yes
+EMP-0310,58,Operations,Analyst,83326,15,4,Yes,4,2,No
+EMP-0311,24,Research & Development,Associate,67606,15,3,Yes,1,3,No
+EMP-0312,52,Human Resources,Specialist,71085,9,4,No,2,1,No
+EMP-0313,26,Sales,Associate,35553,15,1,No,1,0,No
+EMP-0314,30,Operations,Technician,76808,11,3,No,4,1,No
+EMP-0315,56,Operations,Analyst,70171,15,1,Yes,3,0,No
+EMP-0316,32,Operations,Executive,63850,14,1,Yes,1,5,Yes
+EMP-0317,41,Operations,Analyst,71496,9,1,Yes,4,4,No
+EMP-0318,36,Sales,Analyst,57634,13,2,No,3,1,No
+EMP-0319,45,Human Resources,Specialist,54346,6,1,Yes,1,3,No
+EMP-0320,37,Research & Development,Analyst,60646,15,2,Yes,1,3,No
+EMP-0321,38,Sales,Technician,56644,19,1,No,4,0,No
+EMP-0322,53,Sales,Manager,104250,4,1,No,2,6,No
+EMP-0323,43,Operations,Executive,81414,14,2,No,3,6,No
+EMP-0324,43,Finance,Technician,47568,2,2,Yes,4,5,Yes
+EMP-0325,53,Sales,Executive,101653,7,2,No,2,5,No
+EMP-0326,38,Operations,Executive,57209,14,2,No,1,3,No
+EMP-0327,53,Operations,Executive,65530,5,2,No,1,5,Yes
+EMP-0328,49,Research & Development,Manager,81154,4,1,Yes,4,3,Yes
+EMP-0329,56,Research & Development,Technician,29540,8,2,Yes,3,1,Yes
+EMP-0330,39,Finance,Manager,60734,2,4,No,2,1,No
+EMP-0331,43,Human Resources,Associate,54680,13,1,Yes,1,5,No
+EMP-0332,26,Research & Development,Technician,68691,2,1,No,3,3,No
+EMP-0333,25,Research & Development,Manager,71661,6,4,No,1,5,No
+EMP-0334,25,Sales,Specialist,63609,6,3,Yes,1,1,No
+EMP-0335,46,Research & Development,Executive,62774,20,2,Yes,3,3,No
+EMP-0336,34,Research & Development,Associate,84172,20,4,Yes,3,0,No
+EMP-0337,32,Research & Development,Technician,70427,1,2,No,3,1,No
+EMP-0338,45,Research & Development,Specialist,65746,3,3,Yes,4,0,No
+EMP-0339,36,Human Resources,Associate,67662,15,3,No,2,1,No
+EMP-0340,26,Research & Development,Technician,98046,6,1,No,3,4,No
+EMP-0341,43,Research & Development,Analyst,68108,13,4,No,2,0,No
+EMP-0342,43,Sales,Technician,55740,19,3,No,2,1,No
+EMP-0343,26,Operations,Manager,30638,3,1,No,1,4,No
+EMP-0344,31,Sales,Manager,39189,20,4,No,4,1,No
+EMP-0345,30,Research & Development,Analyst,56594,1,3,No,3,3,No
+EMP-0346,48,Sales,Associate,63049,4,4,No,3,6,No
+EMP-0347,30,Finance,Specialist,54999,10,4,No,1,5,No
+EMP-0348,22,Research & Development,Manager,71321,18,2,No,1,0,Yes
+EMP-0349,31,Research & Development,Analyst,54767,11,4,Yes,4,1,No
+EMP-0350,39,Operations,Manager,48539,2,1,No,3,4,No
+EMP-0351,51,Finance,Specialist,76028,5,2,Yes,1,2,No
+EMP-0352,23,Research & Development,Associate,89649,15,3,No,3,2,No
+EMP-0353,56,Research & Development,Specialist,45071,11,3,Yes,4,3,No
+EMP-0354,34,Operations,Technician,69387,0,1,Yes,4,4,No
+EMP-0355,34,Operations,Executive,30710,10,1,No,2,3,No
+EMP-0356,21,Finance,Associate,38458,8,4,No,2,0,No
+EMP-0357,32,Finance,Technician,54402,0,4,No,4,0,No
+EMP-0358,39,Operations,Technician,85428,5,3,No,2,0,No
+EMP-0359,46,Operations,Executive,50983,19,3,No,3,1,No
+EMP-0360,51,Sales,Executive,50310,14,4,No,4,5,No
+EMP-0361,41,Operations,Technician,65650,1,1,No,2,6,No
+EMP-0362,25,Finance,Analyst,65668,0,4,No,3,3,No
+EMP-0363,36,Research & Development,Associate,50868,7,1,Yes,2,0,No
+EMP-0364,50,Research & Development,Manager,100752,9,3,No,3,0,No
+EMP-0365,46,Research & Development,Manager,60223,9,2,No,1,5,No
+EMP-0366,44,Operations,Manager,67045,14,4,No,4,2,No
+EMP-0367,41,Human Resources,Executive,57768,3,1,Yes,3,6,No
+EMP-0368,41,Sales,Technician,72919,0,3,Yes,1,3,No
+EMP-0369,60,Human Resources,Manager,87229,14,1,Yes,3,6,No
+EMP-0370,44,Sales,Manager,94946,18,1,No,2,0,No
+EMP-0371,44,Research & Development,Technician,51279,3,2,No,4,6,No
+EMP-0372,34,Research & Development,Analyst,84814,7,4,No,4,3,Yes
+EMP-0373,40,Human Resources,Specialist,74894,13,2,Yes,2,3,No
+EMP-0374,49,Sales,Technician,82542,3,3,No,3,3,No
+EMP-0375,55,Sales,Manager,63346,18,3,No,1,2,No
+EMP-0376,52,Research & Development,Manager,61633,4,4,No,4,4,No
+EMP-0377,47,Human Resources,Executive,81843,11,2,No,3,5,Yes
+EMP-0378,52,Operations,Associate,82184,7,1,Yes,3,5,Yes
+EMP-0379,22,Finance,Manager,93183,14,4,No,3,6,No
+EMP-0380,31,Finance,Technician,68574,4,2,No,2,2,Yes
+EMP-0381,30,Research & Development,Executive,63076,2,1,Yes,3,5,No
+EMP-0382,47,Sales,Analyst,26000,10,4,No,2,6,No
+EMP-0383,51,Operations,Executive,35997,18,4,No,3,0,No
+EMP-0384,26,Research & Development,Analyst,57903,13,1,No,1,3,No
+EMP-0385,28,Sales,Technician,45181,15,4,Yes,1,4,No
+EMP-0386,40,Research & Development,Manager,79654,9,3,Yes,4,3,No
+EMP-0387,59,Human Resources,Associate,41420,2,2,No,3,0,No
+EMP-0388,21,Research & Development,Manager,55977,8,3,Yes,1,4,Yes
+EMP-0389,56,Sales,Manager,56684,20,1,No,1,2,No
+EMP-0390,28,Human Resources,Manager,86685,16,1,No,3,4,No
+EMP-0391,31,Sales,Manager,54052,14,1,No,1,0,Yes
+EMP-0392,46,Research & Development,Technician,73143,6,1,No,2,0,No
+EMP-0393,50,Operations,Technician,68523,12,3,No,2,4,No
+EMP-0394,55,Operations,Associate,81259,13,4,Yes,1,6,No
+EMP-0395,21,Research & Development,Associate,80304,13,2,Yes,2,4,No
+EMP-0396,22,Sales,Technician,64398,18,1,No,2,6,No
+EMP-0397,40,Research & Development,Manager,34467,14,2,No,1,5,No
+EMP-0398,43,Research & Development,Analyst,60829,4,3,No,3,1,No
+EMP-0399,31,Operations,Manager,64641,4,4,No,2,0,No
+EMP-0400,46,Finance,Analyst,70148,13,3,No,1,3,No
+EMP-0401,31,Research & Development,Analyst,51724,18,2,No,1,4,Yes
+EMP-0402,58,Finance,Associate,85536,19,3,Yes,4,5,No
+EMP-0403,28,Research & Development,Associate,65245,12,1,No,1,3,Yes
+EMP-0404,47,Research & Development,Analyst,48431,11,2,Yes,4,6,Yes
+EMP-0405,42,Operations,Technician,56752,17,3,No,1,5,No
+EMP-0406,25,Sales,Executive,99714,20,1,Yes,1,4,No
+EMP-0407,45,Research & Development,Manager,76959,0,1,No,3,3,No
+EMP-0408,26,Operations,Technician,83872,6,4,Yes,4,0,No
+EMP-0409,42,Research & Development,Technician,46251,7,1,No,1,5,Yes
+EMP-0410,46,Research & Development,Specialist,52601,11,1,Yes,2,4,No
+EMP-0411,23,Sales,Associate,52734,6,3,No,4,6,No
+EMP-0412,29,Research & Development,Specialist,68319,6,2,No,1,0,No
+EMP-0413,32,Research & Development,Technician,61868,0,4,No,1,1,No
+EMP-0414,58,Research & Development,Analyst,56189,0,4,Yes,2,4,No
+EMP-0415,29,Research & Development,Technician,58447,9,4,No,4,3,Yes
+EMP-0416,57,Research & Development,Technician,50707,20,2,No,4,4,No
+EMP-0417,42,Human Resources,Technician,61763,6,4,Yes,3,3,No
+EMP-0418,58,Operations,Executive,85038,5,2,No,3,4,Yes
+EMP-0419,54,Human Resources,Associate,37763,5,1,No,1,4,No
+EMP-0420,32,Human Resources,Specialist,71237,20,4,No,1,1,No
+EMP-0421,43,Operations,Manager,89842,13,3,No,4,5,No
+EMP-0422,49,Sales,Specialist,61703,13,1,No,3,3,No
+EMP-0423,24,Research & Development,Associate,55480,3,4,No,1,4,No
+EMP-0424,47,Sales,Associate,81636,18,1,No,3,4,No
+EMP-0425,39,Research & Development,Technician,47284,4,3,No,3,5,No
+EMP-0426,22,Operations,Manager,64592,20,2,No,3,2,No
+EMP-0427,55,Research & Development,Technician,46283,20,1,Yes,4,0,No
+EMP-0428,31,Operations,Technician,31338,11,4,No,3,1,No
+EMP-0429,55,Sales,Executive,62264,18,3,No,1,6,No
+EMP-0430,29,Research & Development,Associate,42259,20,4,No,4,1,No
+EMP-0431,42,Research & Development,Technician,64790,12,3,Yes,1,1,Yes
+EMP-0432,35,Sales,Specialist,85071,16,4,Yes,3,6,Yes
+EMP-0433,56,Research & Development,Manager,98377,12,4,Yes,4,1,No
+EMP-0434,59,Human Resources,Technician,66684,11,4,No,1,3,No
+EMP-0435,51,Research & Development,Associate,83346,7,3,No,4,2,No
+EMP-0436,54,Operations,Executive,72181,13,1,No,4,4,No
+EMP-0437,51,Operations,Analyst,58104,5,2,No,3,4,No
+EMP-0438,32,Research & Development,Executive,30354,4,3,No,2,3,No
+EMP-0439,57,Operations,Executive,94277,5,1,No,1,3,No
+EMP-0440,42,Sales,Executive,46116,0,1,No,3,5,No
+EMP-0441,34,Research & Development,Analyst,89890,19,2,No,1,4,No
+EMP-0442,28,Research & Development,Specialist,74663,5,4,No,3,3,No
+EMP-0443,49,Research & Development,Executive,47432,16,2,No,1,6,No
+EMP-0444,32,Research & Development,Executive,70616,9,4,No,2,0,No
+EMP-0445,47,Research & Development,Technician,103392,7,4,Yes,3,5,No
+EMP-0446,23,Operations,Executive,92642,4,2,No,1,1,No
+EMP-0447,46,Research & Development,Technician,55771,17,1,No,4,2,No
+EMP-0448,46,Operations,Associate,52184,10,4,No,3,0,No
+EMP-0449,41,Research & Development,Technician,66804,9,4,No,1,3,No
+EMP-0450,47,Research & Development,Technician,62021,13,3,No,4,5,No
+EMP-0451,60,Research & Development,Specialist,86595,16,4,Yes,3,2,Yes
+EMP-0452,54,Research & Development,Technician,78313,13,1,No,4,4,No
+EMP-0453,38,Research & Development,Specialist,34540,9,2,No,3,2,No
+EMP-0454,55,Finance,Manager,73256,18,3,No,3,5,No
+EMP-0455,59,Research & Development,Specialist,61776,18,1,No,2,6,Yes
+EMP-0456,27,Sales,Technician,65668,20,4,No,1,5,Yes
+EMP-0457,35,Finance,Manager,69481,1,3,No,1,2,No
+EMP-0458,50,Human Resources,Specialist,86577,18,2,No,2,5,No
+EMP-0459,41,Operations,Analyst,82600,4,1,No,2,0,No
+EMP-0460,26,Research & Development,Technician,51505,13,1,No,4,6,No
+EMP-0461,39,Human Resources,Specialist,63945,13,3,No,3,5,No
+EMP-0462,35,Research & Development,Analyst,56927,4,4,Yes,2,4,Yes
+EMP-0463,50,Finance,Associate,34727,0,1,Yes,3,4,No
+EMP-0464,41,Research & Development,Associate,63031,19,2,No,3,1,No
+EMP-0465,26,Sales,Associate,98206,18,3,No,4,3,No
+EMP-0466,22,Operations,Technician,34183,3,2,No,2,0,No
+EMP-0467,32,Finance,Executive,64567,12,3,No,1,2,No
+EMP-0468,27,Human Resources,Executive,63990,3,3,Yes,1,4,No
+EMP-0469,56,Research & Development,Specialist,70179,11,4,No,1,2,No
+EMP-0470,31,Finance,Executive,47671,6,3,No,3,5,No
+EMP-0471,46,Sales,Technician,39348,15,3,No,4,5,No
+EMP-0472,26,Research & Development,Specialist,40185,12,2,Yes,3,3,Yes
+EMP-0473,38,Sales,Associate,88957,10,1,No,4,2,No
+EMP-0474,58,Sales,Manager,47312,14,1,No,3,2,No
+EMP-0475,46,Sales,Executive,56008,9,1,No,4,3,No
+EMP-0476,32,Finance,Executive,102883,0,4,Yes,2,5,Yes
+EMP-0477,50,Sales,Technician,51783,12,1,No,2,0,No
+EMP-0478,41,Operations,Executive,71163,16,2,No,4,3,Yes
+EMP-0479,30,Operations,Analyst,84149,10,3,No,3,3,No
+EMP-0480,60,Sales,Executive,83283,3,3,No,2,2,No
+EMP-0481,58,Finance,Manager,41032,0,1,Yes,4,1,No
+EMP-0482,43,Research & Development,Analyst,52160,6,4,No,4,5,No
+EMP-0483,22,Operations,Specialist,70443,16,2,No,2,3,No
+EMP-0484,37,Research & Development,Associate,99722,6,1,No,3,4,No
+EMP-0485,41,Research & Development,Analyst,51293,20,1,No,2,0,Yes
+EMP-0486,58,Research & Development,Manager,56115,6,4,No,2,1,No
+EMP-0487,50,Operations,Analyst,72552,8,4,No,4,1,No
+EMP-0488,29,Sales,Specialist,76154,15,4,No,3,2,No
+EMP-0489,41,Operations,Analyst,77245,12,2,Yes,1,5,No
+EMP-0490,28,Sales,Executive,49766,0,4,No,3,4,No
+EMP-0491,39,Human Resources,Analyst,55423,1,2,No,3,6,Yes
+EMP-0492,42,Research & Development,Executive,68879,4,1,No,3,2,No
+EMP-0493,41,Sales,Technician,87722,18,4,No,2,5,No
+EMP-0494,38,Sales,Manager,60707,0,2,No,3,1,No
+EMP-0495,38,Research & Development,Manager,64599,1,3,No,4,5,No
+EMP-0496,52,Finance,Analyst,46533,16,3,No,1,4,No
+EMP-0497,41,Finance,Associate,98538,13,1,Yes,3,0,Yes
+EMP-0498,22,Sales,Executive,67777,20,4,No,4,4,No
+EMP-0499,50,Research & Development,Manager,84400,4,1,No,2,3,No
+EMP-0500,45,Sales,Associate,65538,13,4,No,2,0,No
+EMP-0501,48,Finance,Technician,66535,2,2,No,1,5,No
+EMP-0502,49,Finance,Manager,37994,12,2,No,1,3,No
+EMP-0503,27,Operations,Associate,26286,2,2,Yes,2,4,No
+EMP-0504,59,Operations,Analyst,87534,19,3,Yes,4,4,Yes
+EMP-0505,60,Research & Development,Manager,66405,8,1,No,1,0,No
+EMP-0506,26,Research & Development,Executive,68716,5,1,Yes,1,2,No
+EMP-0507,29,Operations,Specialist,42517,20,3,No,4,4,Yes
+EMP-0508,30,Sales,Manager,48745,1,3,Yes,4,2,No
+EMP-0509,59,Sales,Manager,84121,16,4,No,1,6,No
+EMP-0510,58,Research & Development,Technician,96323,10,4,No,2,2,No
+EMP-0511,31,Finance,Manager,53817,14,4,No,2,3,No
+EMP-0512,46,Finance,Specialist,77087,5,4,No,2,3,No
+EMP-0513,30,Operations,Executive,68420,18,4,Yes,1,0,No
+EMP-0514,22,Research & Development,Technician,62830,9,2,No,1,5,No
+EMP-0515,30,Research & Development,Executive,98335,8,4,No,3,0,No
+EMP-0516,24,Research & Development,Specialist,56842,9,4,No,1,3,No
+EMP-0517,54,Finance,Technician,87333,6,3,Yes,3,6,No
+EMP-0518,52,Sales,Executive,71866,6,1,No,1,6,No
+EMP-0519,28,Operations,Analyst,64696,2,1,No,1,1,No
+EMP-0520,43,Research & Development,Associate,89696,10,2,No,1,2,Yes
+EMP-0521,29,Finance,Associate,70222,9,3,No,2,3,No
+EMP-0522,43,Operations,Analyst,63264,7,3,No,2,4,No
+EMP-0523,56,Research & Development,Manager,89830,20,4,No,2,1,No
+EMP-0524,56,Finance,Associate,87487,2,3,No,2,3,No
+EMP-0525,54,Research & Development,Analyst,86635,19,3,No,4,5,No
+EMP-0526,30,Operations,Analyst,26000,18,4,No,2,5,No
+EMP-0527,28,Operations,Associate,72923,0,4,No,4,5,No
+EMP-0528,27,Research & Development,Executive,68818,14,3,No,1,6,No
+EMP-0529,26,Sales,Technician,64372,4,3,No,2,6,No
+EMP-0530,45,Operations,Specialist,75976,0,1,Yes,1,3,No
+EMP-0531,47,Operations,Specialist,69690,18,3,No,2,6,No
+EMP-0532,56,Human Resources,Specialist,77201,2,1,No,1,3,No
+EMP-0533,24,Operations,Specialist,60177,6,2,No,1,4,No
+EMP-0534,31,Research & Development,Associate,91967,2,3,Yes,1,6,No
+EMP-0535,50,Research & Development,Analyst,79021,2,1,No,1,0,Yes
+EMP-0536,48,Research & Development,Manager,74765,1,3,No,2,6,No
+EMP-0537,38,Sales,Analyst,73887,17,2,No,3,5,No
+EMP-0538,27,Research & Development,Associate,85831,1,3,No,1,6,No
+EMP-0539,40,Human Resources,Specialist,83390,15,2,Yes,3,5,No
+EMP-0540,27,Sales,Manager,62970,3,2,No,2,1,No
+EMP-0541,42,Research & Development,Specialist,82826,19,2,Yes,2,2,No
+EMP-0542,57,Finance,Manager,68133,17,1,No,4,0,No
+EMP-0543,28,Finance,Manager,99505,13,1,Yes,2,4,No
+EMP-0544,25,Operations,Associate,84759,17,4,No,2,3,No
+EMP-0545,50,Research & Development,Associate,53739,6,1,No,1,3,No
+EMP-0546,21,Operations,Associate,106953,16,2,No,1,5,No
+EMP-0547,60,Sales,Specialist,27163,4,1,No,4,5,No
+EMP-0548,51,Sales,Technician,76472,12,3,No,3,0,Yes
+EMP-0549,37,Finance,Analyst,52468,19,3,No,2,6,No
+EMP-0550,35,Research & Development,Manager,98879,15,2,Yes,2,2,No
+EMP-0551,36,Finance,Executive,69551,5,4,No,3,5,No
+EMP-0552,36,Research & Development,Manager,50712,15,2,No,1,4,No
+EMP-0553,54,Sales,Associate,60203,18,3,No,4,3,No
+EMP-0554,52,Research & Development,Analyst,52149,18,2,No,4,1,No
+EMP-0555,29,Sales,Associate,59496,15,3,No,3,1,No
+EMP-0556,28,Research & Development,Associate,59084,15,1,No,3,5,No
+EMP-0557,42,Sales,Analyst,51479,16,2,Yes,1,2,No
+EMP-0558,47,Research & Development,Executive,69861,15,3,No,4,1,Yes
+EMP-0559,50,Finance,Specialist,72042,2,4,Yes,3,0,No
+EMP-0560,33,Sales,Technician,47066,16,2,No,4,5,No
+EMP-0561,40,Human Resources,Manager,35151,3,2,No,4,2,No
+EMP-0562,25,Research & Development,Associate,70597,11,2,No,3,2,No
+EMP-0563,39,Research & Development,Executive,74575,7,2,Yes,2,2,No
+EMP-0564,48,Research & Development,Associate,78144,4,4,No,3,4,No
+EMP-0565,33,Human Resources,Associate,74921,5,3,No,3,3,No
+EMP-0566,33,Operations,Technician,93309,1,2,No,2,3,Yes
+EMP-0567,39,Sales,Manager,82947,9,2,No,3,1,No
+EMP-0568,55,Operations,Executive,113237,8,3,No,4,2,No
+EMP-0569,45,Sales,Executive,120812,8,3,No,1,6,No
+EMP-0570,57,Research & Development,Associate,33354,1,2,Yes,3,3,No
+EMP-0571,23,Research & Development,Executive,26000,12,4,No,4,6,No
+EMP-0572,54,Sales,Manager,64867,3,2,No,2,5,No
+EMP-0573,22,Sales,Technician,74076,17,2,No,2,4,No
+EMP-0574,33,Sales,Executive,63634,0,1,Yes,1,3,No
+EMP-0575,38,Sales,Associate,77664,1,2,No,2,5,No
+EMP-0576,30,Research & Development,Technician,60136,6,4,No,3,0,No
+EMP-0577,60,Sales,Associate,52509,8,4,No,4,3,No
+EMP-0578,56,Operations,Analyst,55228,20,2,Yes,3,4,No
+EMP-0579,43,Operations,Manager,61397,11,1,No,2,0,No
+EMP-0580,39,Research & Development,Specialist,80183,7,3,No,4,1,No
+EMP-0581,51,Sales,Associate,56239,17,3,Yes,1,0,No
+EMP-0582,49,Research & Development,Associate,59799,5,4,No,1,3,No
+EMP-0583,40,Operations,Associate,75264,18,3,No,3,3,No
+EMP-0584,54,Research & Development,Specialist,61422,8,1,No,4,3,No
+EMP-0585,28,Sales,Technician,85101,6,4,Yes,1,0,No
+EMP-0586,32,Operations,Technician,48449,6,3,No,1,3,No
+EMP-0587,21,Research & Development,Associate,44545,0,4,Yes,3,6,No
+EMP-0588,25,Research & Development,Technician,70483,14,1,No,3,0,No
+EMP-0589,28,Operations,Associate,72277,12,2,No,3,5,No
+EMP-0590,45,Operations,Technician,49431,13,2,No,2,1,No
+EMP-0591,55,Research & Development,Technician,89185,13,2,Yes,1,0,No
+EMP-0592,44,Research & Development,Specialist,99649,0,4,No,2,0,Yes
+EMP-0593,38,Research & Development,Technician,53699,18,1,Yes,2,0,Yes
+EMP-0594,31,Sales,Analyst,91771,10,1,No,2,2,No
+EMP-0595,25,Research & Development,Manager,26000,14,1,No,4,3,No
+EMP-0596,44,Sales,Analyst,84370,0,4,No,1,4,No
+EMP-0597,26,Human Resources,Manager,49560,15,1,No,2,0,Yes
+EMP-0598,52,Finance,Executive,82569,14,3,Yes,1,4,No
+EMP-0599,37,Operations,Technician,47697,7,1,Yes,3,5,No
+EMP-0600,35,Operations,Executive,63767,19,2,No,4,0,No
+EMP-0601,22,Sales,Specialist,50418,13,3,No,4,4,No
+EMP-0602,30,Sales,Associate,61150,19,1,Yes,1,0,No
+EMP-0603,21,Research & Development,Analyst,97939,17,1,No,2,3,No
+EMP-0604,50,Research & Development,Specialist,63057,4,3,No,3,4,No
+EMP-0605,40,Sales,Associate,102985,20,1,No,1,6,No
+EMP-0606,52,Finance,Specialist,58055,15,2,No,3,3,No
+EMP-0607,43,Research & Development,Executive,91852,3,3,Yes,1,3,No
+EMP-0608,59,Sales,Technician,35738,16,1,Yes,1,5,No
+EMP-0609,52,Research & Development,Executive,59843,9,1,No,1,1,No
+EMP-0610,26,Operations,Executive,55350,18,2,No,4,1,No
+EMP-0611,25,Human Resources,Specialist,92679,3,3,No,3,3,No
+EMP-0612,56,Sales,Specialist,68334,5,1,No,4,0,No
+EMP-0613,31,Research & Development,Analyst,27415,7,2,Yes,3,0,No
+EMP-0614,51,Operations,Specialist,41418,9,4,No,4,2,No
+EMP-0615,46,Sales,Executive,46772,13,2,No,2,1,No
+EMP-0616,49,Human Resources,Technician,81813,4,2,Yes,4,4,No
+EMP-0617,31,Finance,Manager,79490,14,3,No,1,3,No
+EMP-0618,33,Finance,Specialist,59593,0,2,No,3,3,No
+EMP-0619,43,Sales,Executive,55127,6,2,No,4,3,No
+EMP-0620,21,Operations,Associate,77895,13,4,No,4,0,No
+EMP-0621,33,Research & Development,Specialist,44669,5,1,Yes,2,2,No
+EMP-0622,41,Sales,Analyst,73238,9,3,No,1,0,Yes
+EMP-0623,29,Sales,Manager,71705,12,2,No,3,2,Yes
+EMP-0624,32,Research & Development,Technician,60057,5,4,Yes,1,4,No
+EMP-0625,60,Sales,Technician,72158,20,3,No,4,6,No
+EMP-0626,32,Finance,Specialist,66838,17,4,No,3,2,No
+EMP-0627,57,Operations,Executive,73954,20,1,No,3,1,No
+EMP-0628,58,Sales,Specialist,40986,10,1,No,2,4,No
+EMP-0629,47,Operations,Analyst,76061,7,4,No,1,6,No
+EMP-0630,27,Operations,Specialist,83479,20,2,Yes,3,2,No
+EMP-0631,29,Sales,Associate,70777,15,4,Yes,2,5,No
+EMP-0632,58,Finance,Specialist,75822,16,3,Yes,2,2,No
+EMP-0633,21,Operations,Executive,63021,3,2,No,1,4,No
+EMP-0634,41,Finance,Specialist,81044,18,1,No,2,1,No
+EMP-0635,44,Research & Development,Manager,66174,11,1,No,4,1,No
+EMP-0636,54,Operations,Technician,44337,16,3,Yes,4,6,Yes
+EMP-0637,56,Finance,Specialist,79764,17,1,Yes,2,2,No
+EMP-0638,32,Research & Development,Technician,35585,2,1,No,1,0,No
+EMP-0639,41,Sales,Analyst,70090,2,1,Yes,1,5,No
+EMP-0640,46,Research & Development,Executive,58084,1,4,No,1,0,No
+EMP-0641,59,Research & Development,Executive,56934,13,3,No,1,0,No
+EMP-0642,43,Research & Development,Analyst,68096,19,3,No,3,5,No
+EMP-0643,25,Sales,Analyst,52233,0,3,No,3,2,No
+EMP-0644,57,Operations,Analyst,74220,2,3,No,4,0,No
+EMP-0645,41,Finance,Specialist,66022,10,2,Yes,2,6,No
+EMP-0646,28,Research & Development,Executive,53889,8,2,No,4,1,No
+EMP-0647,28,Sales,Specialist,89087,2,3,Yes,1,4,No
+EMP-0648,29,Sales,Technician,68686,12,4,Yes,1,1,No
+EMP-0649,49,Sales,Analyst,76354,19,4,No,4,4,No
+EMP-0650,58,Human Resources,Technician,90499,4,3,Yes,4,4,No
+EMP-0651,38,Sales,Associate,90203,0,4,No,3,5,No
+EMP-0652,24,Operations,Executive,75436,4,4,No,3,2,No
+EMP-0653,56,Research & Development,Technician,59552,3,3,No,3,4,No
+EMP-0654,46,Sales,Associate,39265,9,4,No,4,5,No
+EMP-0655,43,Operations,Technician,68720,2,1,No,1,5,No
+EMP-0656,23,Research & Development,Manager,84703,7,1,No,1,5,No
+EMP-0657,59,Research & Development,Analyst,71378,2,2,Yes,1,2,Yes
+EMP-0658,24,Sales,Specialist,26000,14,1,No,2,3,Yes
+EMP-0659,45,Human Resources,Analyst,80661,9,2,Yes,1,6,No
+EMP-0660,44,Research & Development,Manager,81767,1,1,Yes,3,1,No
+EMP-0661,41,Operations,Executive,59578,0,4,Yes,1,4,No
+EMP-0662,43,Human Resources,Analyst,82791,10,3,No,3,5,No
+EMP-0663,36,Operations,Manager,76303,12,1,No,3,3,No
+EMP-0664,43,Human Resources,Executive,52661,3,3,No,1,6,No
+EMP-0665,35,Finance,Analyst,87883,6,3,No,2,2,No
+EMP-0666,39,Finance,Manager,42185,12,2,No,3,5,No
+EMP-0667,48,Research & Development,Analyst,63970,9,4,No,1,4,No
+EMP-0668,50,Finance,Manager,62174,2,4,Yes,3,0,No
+EMP-0669,27,Human Resources,Associate,50142,8,4,Yes,4,5,No
+EMP-0670,60,Sales,Specialist,70468,4,1,No,2,4,No
+EMP-0671,24,Finance,Technician,88587,19,2,Yes,1,1,No
+EMP-0672,32,Research & Development,Technician,87459,16,4,No,3,4,No
+EMP-0673,34,Research & Development,Technician,78026,6,2,No,4,3,No
+EMP-0674,33,Sales,Analyst,34473,4,2,No,2,6,No
+EMP-0675,35,Sales,Manager,40953,2,2,Yes,4,2,No
+EMP-0676,33,Sales,Associate,67991,15,2,No,4,1,No
+EMP-0677,38,Sales,Analyst,64384,19,3,No,2,0,Yes
+EMP-0678,51,Sales,Executive,56035,5,1,No,3,5,No
+EMP-0679,54,Sales,Executive,99296,13,4,No,1,6,No
+EMP-0680,34,Research & Development,Associate,66905,4,3,No,3,4,No
+EMP-0681,31,Research & Development,Analyst,74763,19,1,No,4,2,Yes
+EMP-0682,48,Operations,Executive,82782,6,4,Yes,4,6,Yes
+EMP-0683,23,Operations,Analyst,65989,2,3,No,1,1,No
+EMP-0684,38,Sales,Analyst,111639,18,2,No,3,4,No
+EMP-0685,29,Research & Development,Executive,48073,19,2,Yes,1,4,No
+EMP-0686,45,Research & Development,Analyst,54091,8,3,No,2,5,No
+EMP-0687,24,Research & Development,Technician,48029,19,1,No,4,6,No
+EMP-0688,54,Research & Development,Technician,93128,5,3,No,3,2,No
+EMP-0689,31,Human Resources,Technician,79438,5,3,Yes,2,0,No
+EMP-0690,41,Human Resources,Analyst,55205,11,2,No,4,1,Yes
+EMP-0691,43,Research & Development,Executive,49450,12,2,Yes,4,5,No
+EMP-0692,40,Finance,Specialist,89928,8,3,No,1,2,No
+EMP-0693,38,Research & Development,Manager,71510,16,3,No,1,0,Yes
+EMP-0694,31,Operations,Associate,90388,16,2,No,3,5,No
+EMP-0695,51,Operations,Specialist,63917,2,4,No,4,4,No
+EMP-0696,41,Research & Development,Associate,74208,20,4,No,1,0,No
+EMP-0697,29,Finance,Technician,70404,3,2,No,3,4,No
+EMP-0698,31,Operations,Analyst,53766,11,3,No,4,4,No
+EMP-0699,38,Research & Development,Specialist,62405,8,4,Yes,4,6,No
+EMP-0700,54,Sales,Analyst,43683,9,1,No,3,6,No
+EMP-0701,59,Finance,Technician,73894,2,3,No,4,6,No
+EMP-0702,36,Research & Development,Executive,78702,7,4,No,4,6,No
+EMP-0703,36,Sales,Analyst,82823,0,1,Yes,4,5,No
+EMP-0704,26,Human Resources,Technician,76998,20,2,No,3,4,No
+EMP-0705,42,Research & Development,Technician,62692,3,4,Yes,4,3,No
+EMP-0706,30,Sales,Technician,92935,10,4,No,1,5,No
+EMP-0707,53,Operations,Executive,81062,4,4,No,1,6,No
+EMP-0708,42,Research & Development,Analyst,89994,3,3,No,3,0,No
+EMP-0709,29,Research & Development,Associate,91123,8,1,No,3,0,No
+EMP-0710,57,Human Resources,Analyst,62739,20,1,No,4,3,No
+EMP-0711,53,Sales,Analyst,71982,10,4,No,3,2,No
+EMP-0712,33,Finance,Analyst,78942,20,3,No,1,3,No
+EMP-0713,25,Human Resources,Manager,44315,17,1,Yes,4,2,No
+EMP-0714,31,Research & Development,Specialist,44714,9,1,No,1,5,Yes
+EMP-0715,36,Research & Development,Manager,41612,18,1,No,1,6,No
+EMP-0716,37,Operations,Associate,63054,7,4,No,3,1,No
+EMP-0717,53,Operations,Manager,59000,10,4,No,4,5,No
+EMP-0718,59,Sales,Associate,39158,14,4,No,3,0,No
+EMP-0719,50,Research & Development,Executive,67688,12,1,No,1,5,No
+EMP-0720,54,Research & Development,Technician,63279,17,3,Yes,1,4,Yes
+EMP-0721,26,Operations,Analyst,86280,3,4,No,4,4,No
+EMP-0722,26,Operations,Technician,101234,10,3,Yes,2,3,No
+EMP-0723,57,Research & Development,Associate,73216,13,4,No,3,0,No
+EMP-0724,45,Operations,Specialist,52461,6,3,Yes,2,5,Yes
+EMP-0725,30,Research & Development,Associate,76641,18,1,Yes,1,0,Yes
+EMP-0726,52,Research & Development,Analyst,65167,6,2,Yes,3,3,No
+EMP-0727,27,Human Resources,Executive,60678,6,2,No,3,1,No
+EMP-0728,51,Research & Development,Executive,49491,6,1,Yes,2,5,No
+EMP-0729,56,Human Resources,Manager,56644,14,3,Yes,3,4,Yes
+EMP-0730,40,Research & Development,Associate,61800,2,4,Yes,2,3,Yes
+EMP-0731,47,Finance,Technician,79474,3,1,No,3,2,No
+EMP-0732,50,Operations,Specialist,74198,16,2,No,4,5,No
+EMP-0733,56,Research & Development,Technician,97860,4,3,No,3,1,No
+EMP-0734,44,Research & Development,Specialist,77138,2,2,Yes,2,5,Yes
+EMP-0735,32,Finance,Specialist,72637,5,1,Yes,1,6,Yes
+EMP-0736,29,Sales,Analyst,59488,8,1,Yes,3,1,Yes
+EMP-0737,35,Finance,Manager,46326,0,1,No,3,4,Yes
+EMP-0738,23,Research & Development,Technician,54742,17,4,Yes,2,2,No
+EMP-0739,48,Sales,Analyst,52403,2,2,Yes,4,6,Yes
+EMP-0740,35,Operations,Executive,26000,8,4,Yes,2,6,No
+EMP-0741,49,Research & Development,Associate,46845,4,3,No,2,2,No
+EMP-0742,23,Sales,Specialist,93840,6,2,No,3,1,No
+EMP-0743,33,Sales,Technician,71635,0,4,Yes,1,0,No
+EMP-0744,36,Finance,Analyst,58223,19,2,No,3,4,No
+EMP-0745,24,Operations,Specialist,72173,19,1,No,4,6,No
+EMP-0746,54,Research & Development,Executive,29839,2,4,No,4,1,No
+EMP-0747,44,Sales,Technician,70078,4,3,Yes,2,5,No
+EMP-0748,54,Sales,Analyst,87995,18,2,No,2,5,No
+EMP-0749,53,Human Resources,Associate,62820,8,3,No,2,3,No
+EMP-0750,22,Research & Development,Specialist,33104,1,4,No,1,1,No
+EMP-0751,55,Research & Development,Specialist,57549,2,2,No,3,4,No
+EMP-0752,23,Research & Development,Analyst,88027,8,4,Yes,2,4,No
+EMP-0753,55,Research & Development,Analyst,69655,11,4,No,1,5,No
+EMP-0754,47,Human Resources,Executive,39470,13,4,No,3,3,No
+EMP-0755,53,Research & Development,Analyst,107617,3,1,Yes,3,0,No
+EMP-0756,40,Sales,Specialist,42431,7,1,Yes,1,1,No
+EMP-0757,27,Research & Development,Specialist,60627,5,1,No,2,2,No
+EMP-0758,26,Research & Development,Specialist,46327,11,3,Yes,4,3,No
+EMP-0759,25,Research & Development,Executive,46352,6,2,No,3,2,No
+EMP-0760,53,Sales,Manager,56861,4,4,No,4,6,No
+EMP-0761,42,Sales,Manager,76451,17,1,No,2,1,No
+EMP-0762,29,Research & Development,Specialist,88230,11,2,Yes,2,4,No
+EMP-0763,25,Research & Development,Executive,58049,9,2,No,2,2,No
+EMP-0764,24,Human Resources,Manager,46817,2,4,No,2,6,No
+EMP-0765,31,Research & Development,Manager,73616,1,1,No,1,6,No
+EMP-0766,50,Sales,Manager,74143,16,2,Yes,1,5,No
+EMP-0767,56,Human Resources,Technician,69327,20,4,Yes,4,5,No
+EMP-0768,45,Research & Development,Executive,69963,12,4,Yes,3,4,No
+EMP-0769,60,Sales,Technician,62974,0,4,Yes,3,4,No
+EMP-0770,36,Operations,Analyst,66767,10,3,No,3,3,No
+EMP-0771,34,Research & Development,Executive,61730,5,1,Yes,2,0,No
+EMP-0772,48,Operations,Executive,84264,1,1,Yes,4,6,Yes
+EMP-0773,26,Sales,Technician,105112,2,2,No,2,6,No
+EMP-0774,57,Operations,Analyst,68234,10,2,Yes,3,3,No
+EMP-0775,52,Operations,Associate,64882,8,3,Yes,3,6,No
+EMP-0776,22,Sales,Executive,69606,11,1,No,1,2,Yes
+EMP-0777,28,Research & Development,Specialist,53157,14,3,No,1,0,No
+EMP-0778,46,Human Resources,Executive,78770,5,2,No,1,5,No
+EMP-0779,50,Research & Development,Manager,72941,6,1,No,2,3,Yes
+EMP-0780,29,Research & Development,Associate,57432,14,4,No,1,6,No
+EMP-0781,50,Operations,Technician,81237,4,2,No,1,1,No
+EMP-0782,39,Finance,Specialist,65342,1,1,No,4,3,No
+EMP-0783,48,Operations,Analyst,47539,17,2,No,2,4,No
+EMP-0784,37,Operations,Specialist,71329,4,4,No,4,0,No
+EMP-0785,39,Operations,Analyst,69266,2,4,No,2,6,No
+EMP-0786,36,Finance,Manager,82288,15,1,No,4,4,No
+EMP-0787,27,Human Resources,Specialist,79968,11,3,No,4,1,No
+EMP-0788,28,Operations,Technician,63034,3,3,Yes,4,5,Yes
+EMP-0789,27,Human Resources,Analyst,56502,17,4,No,2,6,No
+EMP-0790,53,Sales,Associate,65031,5,4,Yes,1,2,No
+EMP-0791,37,Research & Development,Specialist,71540,14,3,No,2,4,No
+EMP-0792,36,Sales,Associate,73708,13,3,No,3,5,No
+EMP-0793,55,Operations,Specialist,70425,17,2,No,3,1,No
+EMP-0794,56,Human Resources,Associate,63366,15,4,Yes,3,3,No
+EMP-0795,30,Research & Development,Analyst,82943,14,4,No,4,3,No
+EMP-0796,35,Sales,Manager,52863,1,4,No,1,2,No
+EMP-0797,37,Research & Development,Specialist,109629,19,4,Yes,2,2,Yes
+EMP-0798,54,Research & Development,Associate,78735,2,3,Yes,2,4,No
+EMP-0799,47,Human Resources,Technician,44705,5,4,No,1,5,No
+EMP-0800,42,Human Resources,Technician,68334,9,4,Yes,3,2,Yes
+EMP-0801,30,Research & Development,Analyst,78908,6,1,No,1,1,No
+EMP-0802,36,Research & Development,Associate,58711,12,1,No,4,5,No
+EMP-0803,22,Research & Development,Manager,38087,1,4,Yes,1,1,No
+EMP-0804,49,Research & Development,Executive,46297,9,2,No,1,0,No
+EMP-0805,57,Operations,Associate,74758,7,4,Yes,1,2,No
+EMP-0806,52,Operations,Manager,33417,13,2,Yes,4,5,Yes
+EMP-0807,33,Finance,Technician,38912,10,2,No,4,5,No
+EMP-0808,40,Research & Development,Associate,74663,15,4,Yes,4,2,Yes
+EMP-0809,59,Sales,Associate,60994,3,3,No,4,3,No
+EMP-0810,38,Operations,Specialist,52476,19,3,No,4,6,No
+EMP-0811,54,Operations,Manager,56095,8,2,Yes,2,5,No
+EMP-0812,44,Sales,Specialist,38525,7,3,No,1,5,No
+EMP-0813,40,Finance,Manager,73720,11,2,No,2,0,No
+EMP-0814,44,Research & Development,Specialist,50482,3,4,Yes,1,1,No
+EMP-0815,29,Sales,Specialist,55356,17,2,No,1,0,No
+EMP-0816,38,Operations,Manager,71242,5,1,No,3,6,No
+EMP-0817,33,Operations,Executive,60381,19,3,No,1,2,No
+EMP-0818,51,Operations,Executive,52316,3,4,No,2,3,No
+EMP-0819,45,Sales,Associate,29190,18,4,No,2,3,No
+EMP-0820,36,Research & Development,Executive,71614,8,1,No,1,3,No
+EMP-0821,53,Operations,Manager,66422,12,4,Yes,3,0,No
+EMP-0822,39,Human Resources,Specialist,55687,18,2,No,4,6,No
+EMP-0823,59,Research & Development,Specialist,46327,2,4,No,3,2,Yes
+EMP-0824,45,Research & Development,Executive,65230,7,3,No,1,6,Yes
+EMP-0825,56,Sales,Specialist,73648,19,4,Yes,4,5,No
+EMP-0826,60,Human Resources,Executive,66760,3,2,No,2,4,No
+EMP-0827,34,Operations,Executive,94485,2,3,Yes,2,4,No
+EMP-0828,31,Sales,Analyst,77686,10,3,No,4,6,No
+EMP-0829,54,Sales,Associate,63069,0,1,No,4,2,No
+EMP-0830,30,Research & Development,Specialist,78289,20,4,No,2,2,Yes
+EMP-0831,51,Research & Development,Associate,65876,18,1,No,2,4,Yes
+EMP-0832,28,Research & Development,Analyst,65813,3,4,No,4,1,No
+EMP-0833,55,Sales,Associate,88335,3,1,No,1,5,No
+EMP-0834,48,Finance,Technician,48835,16,1,No,2,0,No
+EMP-0835,41,Research & Development,Analyst,65420,10,2,No,3,6,No
+EMP-0836,38,Human Resources,Analyst,86415,17,1,No,2,2,No
+EMP-0837,46,Research & Development,Executive,70562,20,1,No,2,0,No
+EMP-0838,36,Research & Development,Executive,58357,8,1,No,1,4,No
+EMP-0839,36,Research & Development,Technician,34289,5,2,No,2,1,Yes
+EMP-0840,29,Finance,Associate,26000,13,2,No,2,2,No
+EMP-0841,27,Research & Development,Executive,102371,13,1,No,4,3,No
+EMP-0842,56,Research & Development,Associate,70553,9,1,Yes,2,4,Yes
+EMP-0843,50,Research & Development,Associate,54487,6,3,No,1,0,No
+EMP-0844,38,Research & Development,Associate,71290,5,2,No,4,0,No
+EMP-0845,54,Research & Development,Associate,47942,10,4,No,2,3,No
+EMP-0846,45,Research & Development,Specialist,59038,8,4,No,4,2,No
+EMP-0847,44,Research & Development,Specialist,48063,9,1,No,1,4,No
+EMP-0848,25,Sales,Associate,39561,2,4,Yes,1,5,Yes
+EMP-0849,42,Finance,Executive,27110,18,3,No,4,4,No
+EMP-0850,25,Sales,Associate,36242,14,4,No,1,0,No
+EMP-0851,48,Operations,Technician,83383,19,2,Yes,1,6,Yes
+EMP-0852,23,Human Resources,Analyst,47236,17,1,Yes,3,5,No
+EMP-0853,41,Sales,Executive,74628,12,4,No,2,0,No
+EMP-0854,35,Human Resources,Associate,82220,6,3,No,2,5,No
+EMP-0855,26,Research & Development,Executive,65298,13,1,Yes,2,6,No
+EMP-0856,39,Operations,Technician,59626,11,1,No,2,3,No
+EMP-0857,29,Operations,Manager,67394,19,1,Yes,2,5,No
+EMP-0858,30,Operations,Executive,57501,4,2,Yes,2,6,Yes
+EMP-0859,56,Research & Development,Specialist,86670,0,2,No,1,6,No
+EMP-0860,34,Operations,Specialist,98778,2,2,Yes,1,6,No
+EMP-0861,37,Human Resources,Analyst,91097,3,4,No,1,1,No
+EMP-0862,21,Operations,Executive,26272,13,4,Yes,3,0,No
+EMP-0863,33,Sales,Executive,57134,3,3,No,3,4,No
+EMP-0864,35,Operations,Executive,65075,2,3,No,1,4,No
+EMP-0865,49,Human Resources,Executive,73335,8,4,Yes,2,3,No
+EMP-0866,25,Research & Development,Specialist,33908,16,2,No,3,1,Yes
+EMP-0867,58,Operations,Technician,33618,8,3,No,1,6,No
+EMP-0868,26,Finance,Analyst,88522,5,3,Yes,2,2,No
+EMP-0869,47,Operations,Technician,54936,5,2,No,4,5,No
+EMP-0870,21,Sales,Technician,38227,17,4,Yes,2,4,No
+EMP-0871,53,Research & Development,Executive,45134,9,1,No,1,6,No
+EMP-0872,48,Finance,Executive,72029,7,1,No,3,4,No
+EMP-0873,54,Sales,Analyst,50194,16,2,Yes,2,4,No
+EMP-0874,58,Finance,Executive,69349,7,4,No,1,5,No
+EMP-0875,54,Human Resources,Associate,47383,7,2,No,1,0,No
+EMP-0876,45,Research & Development,Technician,33604,15,1,No,4,4,No
+EMP-0877,54,Finance,Analyst,90639,6,4,Yes,4,4,Yes
+EMP-0878,24,Sales,Executive,72167,10,1,Yes,3,5,No
+EMP-0879,46,Operations,Executive,58992,13,1,No,1,1,Yes
+EMP-0880,60,Operations,Technician,55615,4,4,Yes,4,4,No
+EMP-0881,36,Research & Development,Specialist,91368,2,2,No,2,1,No
+EMP-0882,60,Research & Development,Technician,75648,17,1,No,2,0,No
+EMP-0883,41,Research & Development,Associate,85643,6,2,No,4,4,No
+EMP-0884,39,Research & Development,Associate,54494,7,3,No,2,0,No
+EMP-0885,33,Operations,Manager,65912,12,4,Yes,1,0,No
+EMP-0886,25,Research & Development,Executive,72240,2,1,Yes,1,3,Yes
+EMP-0887,56,Research & Development,Analyst,55099,0,2,No,4,6,No
+EMP-0888,49,Research & Development,Specialist,63280,8,3,No,3,5,No
+EMP-0889,37,Human Resources,Analyst,54495,20,3,No,3,0,No
+EMP-0890,59,Operations,Associate,72183,12,3,Yes,3,0,No
+EMP-0891,28,Sales,Technician,41215,12,2,No,1,3,No
+EMP-0892,52,Research & Development,Specialist,75295,12,4,Yes,2,3,Yes
+EMP-0893,39,Sales,Manager,70593,18,1,No,4,0,No
+EMP-0894,45,Sales,Analyst,61340,17,4,Yes,1,1,No
+EMP-0895,22,Research & Development,Associate,73091,0,4,No,4,0,No
+EMP-0896,45,Finance,Associate,58431,11,3,No,2,3,No
+EMP-0897,48,Research & Development,Manager,52938,11,2,No,2,4,No
+EMP-0898,60,Sales,Manager,74787,4,2,No,1,2,No
+EMP-0899,34,Human Resources,Executive,75566,20,2,Yes,3,4,No
+EMP-0900,23,Finance,Specialist,55869,5,1,No,2,1,No
+EMP-0901,23,Research & Development,Specialist,54325,17,1,No,2,5,Yes
+EMP-0902,26,Research & Development,Specialist,61706,2,3,No,3,0,No
+EMP-0903,32,Finance,Analyst,55064,12,3,No,3,3,No
+EMP-0904,54,Sales,Manager,92452,15,2,No,4,2,No
+EMP-0905,28,Operations,Associate,70697,10,2,Yes,3,3,Yes
+EMP-0906,26,Operations,Associate,65263,2,1,No,1,3,Yes
+EMP-0907,22,Operations,Technician,48211,2,4,No,3,4,No
+EMP-0908,36,Sales,Executive,78302,12,4,No,1,6,No
+EMP-0909,45,Sales,Specialist,53991,18,1,No,4,3,No
+EMP-0910,32,Operations,Associate,53251,12,2,No,2,1,No
+EMP-0911,40,Research & Development,Technician,78907,2,3,No,3,3,No
+EMP-0912,30,Research & Development,Associate,71972,16,1,No,1,3,No
+EMP-0913,53,Research & Development,Associate,26000,9,1,No,2,6,No
+EMP-0914,22,Sales,Associate,62160,1,4,Yes,3,3,No
+EMP-0915,29,Human Resources,Associate,67259,7,1,No,3,6,No
+EMP-0916,43,Operations,Manager,58887,4,3,No,1,4,No
+EMP-0917,54,Human Resources,Analyst,67887,20,4,No,1,4,No
+EMP-0918,37,Research & Development,Associate,32426,19,3,No,4,2,No
+EMP-0919,23,Operations,Specialist,26000,2,2,No,3,1,No
+EMP-0920,43,Finance,Analyst,47442,12,1,Yes,4,0,No
+EMP-0921,31,Sales,Executive,70080,0,3,No,1,3,Yes
+EMP-0922,33,Human Resources,Specialist,26000,9,2,No,2,6,No
+EMP-0923,57,Sales,Executive,49816,3,4,No,3,0,No
+EMP-0924,58,Research & Development,Analyst,30390,15,3,Yes,4,6,No
+EMP-0925,31,Human Resources,Analyst,60633,1,1,Yes,3,6,No
+EMP-0926,44,Sales,Technician,100242,18,2,No,3,3,No
+EMP-0927,42,Sales,Specialist,61091,4,3,No,2,2,No
+EMP-0928,59,Human Resources,Executive,63065,5,3,No,4,4,No
+EMP-0929,58,Research & Development,Technician,80106,18,3,No,2,5,No
+EMP-0930,35,Research & Development,Analyst,65384,18,1,No,2,0,No
+EMP-0931,22,Research & Development,Analyst,61130,2,1,No,3,3,No
+EMP-0932,21,Finance,Technician,81680,2,1,No,4,0,No
+EMP-0933,21,Operations,Specialist,73494,17,3,No,4,4,No
+EMP-0934,52,Sales,Manager,70195,20,1,Yes,1,0,No
+EMP-0935,50,Finance,Executive,62502,10,4,No,4,2,No
+EMP-0936,54,Sales,Specialist,58771,3,2,Yes,2,5,No
+EMP-0937,26,Research & Development,Manager,81509,3,2,No,1,5,No
+EMP-0938,23,Research & Development,Executive,58944,5,1,Yes,4,1,Yes
+EMP-0939,27,Sales,Executive,87163,14,2,Yes,4,3,No
+EMP-0940,46,Sales,Executive,46151,2,4,Yes,2,1,No
+EMP-0941,21,Finance,Manager,90808,13,1,Yes,1,4,No
+EMP-0942,47,Finance,Manager,73497,16,3,No,1,0,No
+EMP-0943,56,Operations,Specialist,47566,3,1,No,3,5,No
+EMP-0944,26,Operations,Executive,74162,20,1,No,1,0,No
+EMP-0945,50,Research & Development,Associate,53295,20,3,No,1,4,No
+EMP-0946,43,Sales,Manager,65602,6,3,No,1,2,No
+EMP-0947,58,Sales,Manager,56241,2,3,No,4,1,No
+EMP-0948,30,Research & Development,Associate,62608,6,1,No,2,3,No
+EMP-0949,30,Operations,Analyst,81946,5,1,Yes,2,0,No
+EMP-0950,21,Research & Development,Associate,74333,5,2,No,2,4,No
