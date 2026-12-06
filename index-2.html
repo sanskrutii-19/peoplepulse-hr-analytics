@@ -84,20 +84,21 @@ footer{margin-top:64px;background:var(--forest);color:#cfd8c8;padding:30px 0;fon
 <svg class="pulse" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70H120L150 70L170 20L195 105L215 70H330L350 70L370 35L390 90L410 70H600"/></svg>
 </header>
 <main class="wrap">
+  <noscript><div class="note">This dashboard needs JavaScript enabled to draw its charts.</div></noscript>
   <div id="err" role="alert"></div>
   <div class="kpis" id="kpis"></div>
   <p class="fnote" id="fnote"></p>
   <section id="where">
     <div class="sec-h"><h2>Where attrition happens</h2><p>Attrition rate = leavers ÷ headcount. The dashed line is the company-wide rate. Hover for headcount and leavers.</p></div>
-    <div class="grid2"><div class="card"><h3>Attrition rate by department</h3><p class="sub">All departments, highest first</p><div class="chart"><canvas id="c-dep"></canvas></div></div><div class="card"><h3>Attrition rate by job role</h3><p class="sub">Follows the department filter</p><div class="chart"><canvas id="c-role"></canvas></div></div></div>
+    <div class="grid2"><div class="card"><h3>Attrition rate by department</h3><p class="sub">All departments, highest first</p><div class="chart"><canvas id="c-dep" role="img" aria-label="Chart: Attrition rate by department"></canvas></div></div><div class="card"><h3>Attrition rate by job role</h3><p class="sub">Follows the department filter</p><div class="chart"><canvas id="c-role" role="img" aria-label="Chart: Attrition rate by job role"></canvas></div></div></div>
   </section>
   <section id="profile">
     <div class="sec-h"><h2>Employee profile</h2><p>Bars show headcount; the line shows the attrition rate for each group.</p></div>
-    <div class="grid2"><div class="card"><h3>Age group</h3><p class="sub">Years of age</p><div class="chart"><canvas id="c-age"></canvas></div></div><div class="card"><h3>Tenure</h3><p class="sub">Years at company</p><div class="chart"><canvas id="c-ten"></canvas></div></div><div class="card"><h3>Monthly income band</h3><p class="sub">Currency not stated in the dataset</p><div class="chart"><canvas id="c-inc"></canvas></div></div><div class="card"><h3>Training last year</h3><p class="sub">Attrition rate by number of training sessions recorded</p><div class="chart"><canvas id="c-trn"></canvas></div></div></div>
+    <div class="grid2"><div class="card"><h3>Age group</h3><p class="sub">Years of age</p><div class="chart"><canvas id="c-age" role="img" aria-label="Chart: Age group"></canvas></div></div><div class="card"><h3>Tenure</h3><p class="sub">Years at company</p><div class="chart"><canvas id="c-ten" role="img" aria-label="Chart: Tenure"></canvas></div></div><div class="card"><h3>Monthly income band</h3><p class="sub">Currency not stated in the dataset</p><div class="chart"><canvas id="c-inc" role="img" aria-label="Chart: Monthly income band"></canvas></div></div><div class="card"><h3>Training last year</h3><p class="sub">Attrition rate by number of training sessions recorded</p><div class="chart"><canvas id="c-trn" role="img" aria-label="Chart: Training last year"></canvas></div></div></div>
   </section>
   <section id="drivers">
     <div class="sec-h"><h2>Workload and satisfaction</h2><p>Attrition rate by overtime and by the 1–4 survey scores in the dataset.</p></div>
-    <div class="grid3"><div class="card"><h3>Overtime</h3><p class="sub">Overtime vs no overtime</p><div class="chart"><canvas id="c-ot"></canvas></div></div><div class="card"><h3>Job satisfaction</h3><p class="sub">Score 1–4</p><div class="chart"><canvas id="c-sat"></canvas></div></div><div class="card"><h3>Work-life balance</h3><p class="sub">Score 1–4</p><div class="chart"><canvas id="c-wlb"></canvas></div></div></div>
+    <div class="grid3"><div class="card"><h3>Overtime</h3><p class="sub">Overtime vs no overtime</p><div class="chart"><canvas id="c-ot" role="img" aria-label="Chart: Overtime"></canvas></div></div><div class="card"><h3>Job satisfaction</h3><p class="sub">Score 1–4</p><div class="chart"><canvas id="c-sat" role="img" aria-label="Chart: Job satisfaction"></canvas></div></div><div class="card"><h3>Work-life balance</h3><p class="sub">Score 1–4</p><div class="chart"><canvas id="c-wlb" role="img" aria-label="Chart: Work-life balance"></canvas></div></div></div>
   </section>
   <section id="insights">
     <div class="sec-h"><h2>Key insights</h2><p>Calculated from all 950 records (not affected by the department filter). These are observed associations, not proof of cause.</p></div>
